@@ -1,0 +1,89 @@
+post_id,title,category,score,num_comments,author,collected_at
+47679121,Project Glasswing: Securing critical software for the AI era,technology,382,142,Ryan5453,2026-04-08T01:45:59.148470
+47679258,System Card: Claude Mythos Preview [pdf],other,256,162,be7a,2026-04-08T01:46:02.273496
+47679155,Assessing Claude Mythos Preview's cybersecurity capabilities,other,142,16,sweis,2026-04-08T01:46:05.446393
+47677853,GLM-5.1: Towards Long-Horizon Tasks,other,278,87,zixuanlimit,2026-04-08T01:46:08.621389
+47680404,S3 Files and the changing face of S3,other,31,6,werner,2026-04-08T01:46:11.693370
+47678573,Cambodia unveils a statue of famous landmine-sniffing rat Magawa,other,157,31,speckx,2026-04-08T01:46:14.866302
+47680309,Show HN: Gemma 4 Multimodal Fine-Tuner for Apple Silicon,other,23,2,MediaSquirrel,2026-04-08T01:46:17.938350
+47657268,A truck driver spent 20 years making a scale model of every building in NYC,other,100,14,1659447091,2026-04-08T01:46:21.010969
+47673360,Show HN: Brutalist Concrete Laptop Stand (2024),other,625,197,sam-bee,2026-04-08T01:46:24.391509
+47677885,Rescuing old printers with an in-browser Linux VM bridged to WebUSB over USB/IP,other,93,31,gmac,2026-04-08T01:46:27.381178
+47675625,Cloudflare targets 2029 for full post-quantum security,technology,201,65,ilreb,2026-04-08T01:46:30.432366
+47677241,Taste in the age of AI and LLMs,technology,166,150,speckx,2026-04-08T01:46:33.502798
+47664836,AI helps add 10k more photos to OldNYC,technology,72,20,evakhoury,2026-04-08T01:46:36.677229
+47675213,Google open-sources experimental agent orchestration testbed Scion,science,101,30,timbilt,2026-04-08T01:46:39.852367
+47680532,"Cells for NetBSD: kernel-enforced, jail-like isolation",technology,5,1,akagusu,2026-04-08T01:46:43.027243
+47658104,The Image Boards of Hayao Miyazaki,other,20,4,vinhnx,2026-04-08T01:46:46.406653
+47673005,We found an undocumented bug in the Apollo 11 guidance computer code,other,344,174,henrygarner,2026-04-08T01:46:49.580475
+47631515,A new Postcrossing stamp from the USA,other,57,17,Tomte,2026-04-08T01:46:52.754845
+47675302,9 Mothers (YC P26) Is Hiring â€“ Lead Robotics and More,other,1,0,ukd1,2026-04-08T01:46:55.826805
+47671219,John Coltrane Illustrates the Mathematics of Jazz,other,62,4,luu,2026-04-08T01:46:58.898892
+47676557,Moving fast in hardware: lessons from lab to $100M ARR,other,82,22,rryan,2026-04-08T01:47:02.072223
+47628163,Boneyard: Generate pixel-perfect skeleton screens from your real DOM,other,8,3,steveharing1,2026-04-08T01:47:05.055435
+47637580,Emotion Concepts and Their Function in a Large Language Model,other,41,4,Anon84,2026-04-08T01:47:08.216273
+47677142,12k Tons of Dumped Orange Peel Grew into a Landscape Nobody Expected (2017),other,212,76,pulisse,2026-04-08T01:47:11.390430
+47675893,How a blind man made it possible for others with low vision to build Lego sets,other,7,2,speckx,2026-04-08T01:47:14.463329
+47675013,Dropping Cloudflare for Bunny.net,technology,335,179,shintoist,2026-04-08T01:47:17.740316
+47672295,Every GPU That Mattered,other,286,164,jonbaer,2026-04-08T01:47:20.811313
+47679979,US labor force participation continues to slide,other,41,11,toomuchtodo,2026-04-08T01:47:23.986336
+47674027,Show HN: A cartographer's attempt to realistically map Tolkien's world,other,137,25,intofarlands,2026-04-08T01:47:27.057224
+47614528,My Experience as a Rice Farmer,other,338,169,surprisetalk,2026-04-08T01:47:30.334995
+47637353,SQLite in Production: Lessons from Running a Store on a Single File,other,156,100,thunderbong,2026-04-08T01:47:33.611667
+47616475,Haunting Photos Show the Aftermath of the Kursk Submarine Disaster in 2000,other,155,48,mooreds,2026-04-08T01:47:36.991498
+47680023,Tailslayer: Library for reducing tail latency in RAM reads,technology,3,1,hasheddan,2026-04-08T01:47:40.267313
+47672884,Identify a London Underground Line just by listening to it,other,161,51,nelson687,2026-04-08T01:47:43.646780
+47617103,Wi-Fi That Can Withstand a Nuclear Reactor: This receiver chip can take it,other,81,7,voxadam,2026-04-08T01:47:46.924255
+47678888,LED bulbs can damage paintings,technology,8,2,CGMthrowaway,2026-04-08T01:47:50.124086
+47659135,Sam Altman may control our future â€“ can he be trusted?,other,1922,786,adrianhon,2026-04-08T01:47:53.273134
+47672318,Blackholing My Email,technology,157,26,semyonsh,2026-04-08T01:47:56.344964
+47676044,Show HN: Finalrun â€“ Spec-driven testing using English and vision for mobile apps,gaming,21,7,ashish004,2026-04-08T01:47:59.312942
+47629021,Global Physics Photowalk: 2025 winners revealed,science,24,1,ibobev,2026-04-08T01:48:02.591432
+47673379,DeiMOS â€“ A Superoptimizer for the MOS 6502,other,72,17,Aransentin,2026-04-08T01:48:05.867589
+47672778,Breaking the console: a brief history of video game security,gaming,83,25,sprado,2026-04-08T01:48:09.145121
+47673880,Show HN: Pion/handoff â€“ Move WebRTC out of browser and into Go,other,87,13,Sean-Der,2026-04-08T01:48:12.421017
+47673541,AI may be making us think and write more alike,technology,203,212,giuliomagnifico,2026-04-08T01:48:28.496754
+47674950,An AI robot in my home,technology,12,4,kukanani,2026-04-08T01:48:50.105746
+47679873,College instructor turns to typewriters to curb AI-written work,technology,6,0,ohjeez,2026-04-08T01:49:11.914210
+47627217,Running Out of Disk Space in Production,science,124,68,romes,2026-04-08T01:49:21.334767
+47679503,Linux kernel maintainers are following through on removing Intel 486 support,technology,4,0,cpeterso,2026-04-08T01:49:33.725338
+47661065,"The team behind a pro-Iran, Lego-themed viral-video campaign",technology,156,251,tantalor,2026-04-08T01:49:55.433527
+47667672,"Show HN: Hippo, biologically inspired memory for AI agents",technology,116,23,kitfunso,2026-04-08T01:50:01.474749
+47678393,Testing suggests Google's AI Overviews tell millions lies per hour,technology,7,1,SockThief,2026-04-08T01:50:26.766732
+47678747,This Spillway Failed on Purpose [video],technology,7,0,Wilsoniumite,2026-04-08T01:50:36.085628
+47665902,Wikipedia's AI agent row likely just the beginning of the bot-ocalypse,technology,64,86,hackernj,2026-04-08T01:50:49.090420
+47662596,AI singer now occupies eleven spots on iTunes singles chart,technology,234,366,flinner,2026-04-08T01:51:02.298638
+47665207,SOM: A minimal Smalltalk for teaching of and research on Virtual Machines,science,54,0,tosh,2026-04-08T01:51:28.615627
+47652007,"Show HN: Real-time AI (audio/video in, voice out) on an M3 Pro with Gemma E2B",technology,283,35,karimf,2026-04-08T01:51:53.806097
+47664205,Adobe modifies hosts file to detect whether Creative Cloud is installed,technology,327,161,rglullis,2026-04-08T01:52:06.399944
+47656981,"Drop, formerly Massdrop, ends most collaborations and rebrands under Corsair",technology,132,71,stevebmark,2026-04-08T01:52:12.544149
+47655367,"Show HN: Gemma Gem â€“ AI model embedded in a browser â€“ no API keys, no cloud",technology,153,21,ikessler,2026-04-08T01:52:19.200974
+47648828,"Eight years of wanting, three months of building with AI",technology,942,299,brilee,2026-04-08T01:52:38.245349
+47667504,Ask HN: How do you handle marketing as a solo technical founder?,technology,111,82,lazarkap,2026-04-08T01:52:41.421707
+47680076,"China is winning one AI race, the US another â€“ but either might pull ahead",technology,7,0,devonnull,2026-04-08T01:52:51.169929
+47678204,Wait Out AI's Super-Spending False Start,technology,3,1,strict9,2026-04-08T01:53:00.466023
+47676363,"Claude is having another moment, again",technology,21,2,ksajadi,2026-04-08T01:53:06.611006
+47650502,Computational Physics (2nd Edition) (2025),science,183,22,teleforce,2026-04-08T01:53:23.199290
+47672792,"MemPalace, the highest-scoring AI memory system ever benchmarked",technology,34,5,rochoa,2026-04-08T01:53:26.477084
+47656303,Case study: recovery of a corrupted 12 TB multi-device pool,science,116,65,salt4034,2026-04-08T01:54:08.460611
+47673444,"No ""New Deal"" for OpenAI",technology,17,1,jger15,2026-04-08T01:54:21.362750
+47648404,My Google Workspace account suspension,science,369,218,zenincognito,2026-04-08T01:57:58.958307
+47667008,Show HN: I built a site that turns your Steam gaming hours into a RL skill tree,gaming,6,3,naorz,2026-04-08T01:58:45.550711
+47641141,IBM 3270 Information Display System: Color and Programmed Symbols (1979) [pdf],gaming,56,13,hggh,2026-04-08T01:58:59.476435
+47629485,A case study in testing with 100+ Claude agents in parallel,science,66,54,thejash,2026-04-08T01:59:49.856149
+47639303,"Show HN: I made open source, zero power PCB hackathon badges",gaming,158,18,kaipereira,2026-04-08T02:00:49.248566
+47639727,"When legal sports betting surges, so do Americans' financial problems",finance,221,146,pseudolus,2026-04-08T02:01:02.975474
+47644726,"Power-washing, pool-cleaning and mowing â€“ playing games about mundane jobs",gaming,24,4,andsoitis,2026-04-08T02:03:10.661264
+47611993,VR Realizes the Cyberspace Metaphor,science,17,17,dryadin,2026-04-08T02:04:55.926109
+47615449,Artemis II will use laser beams to live-stream 4K moon footage at 260 Mbps,gaming,374,151,speckx,2026-04-08T02:05:08.316742
+47630109,Firm boosts H.264 streaming license fees from $100k up to staggering $4.5M,gaming,193,75,MaximilianEmel,2026-04-08T02:05:52.757167
+47606840,DRAM pricing is killing the hobbyist SBC market,finance,631,548,ingve,2026-04-08T02:08:05.466322
+47669575,"New Jersey cannot regulate Kalshi's prediction market, US appeals court rules",finance,7,0,pseudolus,2026-04-08T02:08:29.941131
+47650383,Program analysis using random interpretation (2005) [pdf],finance,6,0,azhenley,2026-04-08T02:08:36.390925
+47658204,PlayStation 3 emulator makes Cell CPU 'breakthrough' that improves performance,gaming,13,0,adunk,2026-04-08T02:09:08.750691
+47649917,"SPF/PC v4 for MS-DOS, FreeDOS, x86",gaming,22,4,hggh,2026-04-08T02:09:18.479197
+47653642,Binary obfuscation used in AAA Games,gaming,3,0,noztol,2026-04-08T02:10:17.152432
+47651764,How Close Is Too Close? Applying Fluid Dynamics Research Methods to PC Cooling,science,3,1,LabsLucas,2026-04-08T02:11:07.634747
+47607394,SolveSpace (open source 2D/3D CAD) working on Windows 2000 (2025),science,40,6,ruevs,2026-04-08T02:11:50.133360
+47644790,Playing Card Deck Design Tips,gaming,4,2,Timothee,2026-04-08T02:13:24.543522
+47648307,Virtual Mars Traverse: Every inch of Curiosity rover's path since 2012 landing,gaming,4,0,bookofjoe,2026-04-08T02:13:27.732336

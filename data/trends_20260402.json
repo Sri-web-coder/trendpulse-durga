@@ -1,0 +1,425 @@
+[
+    {
+        "post_id": 47611921,
+        "title": "Significant Raise of Reports",
+        "category": "technology",
+        "score": 138,
+        "num_comments": 71,
+        "author": "stratos123",
+        "collected_at": "2026-04-02T21:13:03.898437"
+    },
+    {
+        "post_id": 47611481,
+        "title": "Bringing Clojure programming to Enterprise (2021)",
+        "category": "technology",
+        "score": 131,
+        "num_comments": 65,
+        "author": "smartmic",
+        "collected_at": "2026-04-02T21:13:06.063566"
+    },
+    {
+        "post_id": 47615449,
+        "title": "Artemis II will use laser beams to live-stream 4K moon footage at 260 Mbps",
+        "category": "gaming",
+        "score": 24,
+        "num_comments": 3,
+        "author": "speckx",
+        "collected_at": "2026-04-02T21:13:07.166628"
+    },
+    {
+        "post_id": 47588103,
+        "title": "On the trail of ancient art, deep in the Sahara",
+        "category": "technology",
+        "score": 8,
+        "num_comments": 1,
+        "author": "bookofjoe",
+        "collected_at": "2026-04-02T21:13:09.378916"
+    },
+    {
+        "post_id": 47612775,
+        "title": "The SpaceX IPO: retail investor notes",
+        "category": "technology",
+        "score": 40,
+        "num_comments": 26,
+        "author": "u1hcw9nx",
+        "collected_at": "2026-04-02T21:13:10.431931"
+    },
+    {
+        "post_id": 47609694,
+        "title": "Email obfuscation: What works in 2026?",
+        "category": "technology",
+        "score": 258,
+        "num_comments": 75,
+        "author": "jaden",
+        "collected_at": "2026-04-02T21:13:11.500713"
+    },
+    {
+        "post_id": 47606840,
+        "title": "DRAM pricing is killing the hobbyist SBC market",
+        "category": "finance",
+        "score": 570,
+        "num_comments": 499,
+        "author": "ingve",
+        "collected_at": "2026-04-02T21:13:29.751616"
+    },
+    {
+        "post_id": 47603737,
+        "title": "AI for American-produced cement and concrete",
+        "category": "technology",
+        "score": 209,
+        "num_comments": 115,
+        "author": "latchkey",
+        "collected_at": "2026-04-02T21:13:37.398188"
+    },
+    {
+        "post_id": 47604155,
+        "title": "SpaceX files to go public",
+        "category": "science",
+        "score": 353,
+        "num_comments": 514,
+        "author": "nutjob2",
+        "collected_at": "2026-04-02T21:13:50.027356"
+    },
+    {
+        "post_id": 47614638,
+        "title": "Nvidia rolls out its fix for PC gaming's \"compiling shaders\" wait times",
+        "category": "technology",
+        "score": 6,
+        "num_comments": 1,
+        "author": "Brajeshwar",
+        "collected_at": "2026-04-02T21:13:57.117557"
+    },
+    {
+        "post_id": 47607394,
+        "title": "SolveSpace (open source 2D/3D CAD) working on Windows 2000 (2025)",
+        "category": "science",
+        "score": 34,
+        "num_comments": 6,
+        "author": "ruevs",
+        "collected_at": "2026-04-02T21:14:12.802766"
+    },
+    {
+        "post_id": 47611455,
+        "title": "What Exoskeleton Technology Learned from One User",
+        "category": "technology",
+        "score": 5,
+        "num_comments": 0,
+        "author": "rbanffy",
+        "collected_at": "2026-04-02T21:14:13.924297"
+    },
+    {
+        "post_id": 47565307,
+        "title": "Windows 95 defenses against installers that overwrite a file with an older one",
+        "category": "technology",
+        "score": 159,
+        "num_comments": 88,
+        "author": "michelangelo",
+        "collected_at": "2026-04-02T21:14:19.663696"
+    },
+    {
+        "post_id": 47592755,
+        "title": "OpenAI closes funding round at an $852B valuation",
+        "category": "technology",
+        "score": 520,
+        "num_comments": 486,
+        "author": "surprisetalk",
+        "collected_at": "2026-04-02T21:14:29.305801"
+    },
+    {
+        "post_id": 47572878,
+        "title": "How-to guide: Commissioning a Sensor Physics R&D Lab",
+        "category": "science",
+        "score": 40,
+        "num_comments": 4,
+        "author": "MagneLauritzen",
+        "collected_at": "2026-04-02T21:14:31.445189"
+    },
+    {
+        "post_id": 47608155,
+        "title": "ZomboCom stolen by a hacker, sold, now replaced with AI-generated makeover",
+        "category": "technology",
+        "score": 71,
+        "num_comments": 34,
+        "author": "bananaboy",
+        "collected_at": "2026-04-02T21:14:53.803242"
+    },
+    {
+        "post_id": 47584795,
+        "title": "Why the US Navy won't blast the Iranians and 'open' Strait of Hormuz",
+        "category": "technology",
+        "score": 454,
+        "num_comments": 1397,
+        "author": "KoftaBob",
+        "collected_at": "2026-04-02T21:14:57.127658"
+    },
+    {
+        "post_id": 47609883,
+        "title": "Salomi, a research repo on extreme low-bit transformer quantization",
+        "category": "science",
+        "score": 11,
+        "num_comments": 3,
+        "author": "Edward9055",
+        "collected_at": "2026-04-02T21:14:58.190700"
+    },
+    {
+        "post_id": 47593422,
+        "title": "Show HN: 1-Bit Bonsai, the First Commercially Viable 1-Bit LLMs",
+        "category": "technology",
+        "score": 411,
+        "num_comments": 151,
+        "author": "PrismML",
+        "collected_at": "2026-04-02T21:14:59.299027"
+    },
+    {
+        "post_id": 47546775,
+        "title": "Back to FreeBSD – Part 2 – Jails",
+        "category": "technology",
+        "score": 115,
+        "num_comments": 30,
+        "author": "vermaden",
+        "collected_at": "2026-04-02T21:15:01.869314"
+    },
+    {
+        "post_id": 47592462,
+        "title": "I traced my traffic through a home Tailscale exit node",
+        "category": "technology",
+        "score": 147,
+        "num_comments": 72,
+        "author": "stonecharioteer",
+        "collected_at": "2026-04-02T21:15:02.986100"
+    },
+    {
+        "post_id": 47604245,
+        "title": "Ukrainian drone holds position for 6 weeks",
+        "category": "technology",
+        "score": 157,
+        "num_comments": 181,
+        "author": "AftHurrahWinch",
+        "collected_at": "2026-04-02T21:15:07.919444"
+    },
+    {
+        "post_id": 47604218,
+        "title": "The AI Marketing BS Index",
+        "category": "technology",
+        "score": 103,
+        "num_comments": 22,
+        "author": "speckx",
+        "collected_at": "2026-04-02T21:15:13.655129"
+    },
+    {
+        "post_id": 47558531,
+        "title": "AI Perfected Chess. Humans Made It Unpredictable Again",
+        "category": "technology",
+        "score": 48,
+        "num_comments": 48,
+        "author": "GMoromisato",
+        "collected_at": "2026-04-02T21:15:22.858378"
+    },
+    {
+        "post_id": 47588349,
+        "title": "GitHub Monaspace Case Study",
+        "category": "science",
+        "score": 145,
+        "num_comments": 48,
+        "author": "homebrewer",
+        "collected_at": "2026-04-02T21:15:24.072223"
+    },
+    {
+        "post_id": 47603131,
+        "title": "Google Cloud: Investing in the Future of PostgreSQL",
+        "category": "technology",
+        "score": 29,
+        "num_comments": 8,
+        "author": "kevincox",
+        "collected_at": "2026-04-02T21:15:26.456950"
+    },
+    {
+        "post_id": 47612486,
+        "title": "Half of social-science studies fail replication test in years-long project",
+        "category": "technology",
+        "score": 7,
+        "num_comments": 2,
+        "author": "MrBuddyCasino",
+        "collected_at": "2026-04-02T21:15:27.654629"
+    },
+    {
+        "post_id": 47608130,
+        "title": "Montana referendum to outlaw corporate campaign contributions [video]",
+        "category": "technology",
+        "score": 57,
+        "num_comments": 11,
+        "author": "le-mark",
+        "collected_at": "2026-04-02T21:15:31.134630"
+    },
+    {
+        "post_id": 47549824,
+        "title": "Cherri – programming language that compiles to an Apple Shortuct",
+        "category": "technology",
+        "score": 350,
+        "num_comments": 73,
+        "author": "mihau",
+        "collected_at": "2026-04-02T21:15:36.703267"
+    },
+    {
+        "post_id": 47578086,
+        "title": "Vulnerability research is cooked",
+        "category": "science",
+        "score": 253,
+        "num_comments": 168,
+        "author": "pedro84",
+        "collected_at": "2026-04-02T21:15:40.452526"
+    },
+    {
+        "post_id": 47586614,
+        "title": "Open source CAD in the browser (Solvespace)",
+        "category": "science",
+        "score": 369,
+        "num_comments": 125,
+        "author": "phkahler",
+        "collected_at": "2026-04-02T21:15:44.001650"
+    },
+    {
+        "post_id": 47587866,
+        "title": "Microsoft: Copilot is for entertainment purposes only",
+        "category": "technology",
+        "score": 572,
+        "num_comments": 199,
+        "author": "lpcvoid",
+        "collected_at": "2026-04-02T21:15:50.579133"
+    },
+    {
+        "post_id": 47607159,
+        "title": "AbodeLLM – An offline AI assistant for Android devices, based on open models",
+        "category": "technology",
+        "score": 5,
+        "num_comments": 0,
+        "author": "shaicoleman",
+        "collected_at": "2026-04-02T21:15:57.609867"
+    },
+    {
+        "post_id": 47602277,
+        "title": "Samsung's Blood Pressure Monitoring Feature Now Available",
+        "category": "technology",
+        "score": 11,
+        "num_comments": 3,
+        "author": "brandonb",
+        "collected_at": "2026-04-02T21:16:11.934173"
+    },
+    {
+        "post_id": 47607354,
+        "title": "\"Vibecession\" reflects an increasingly difficult economy and society",
+        "category": "finance",
+        "score": 29,
+        "num_comments": 5,
+        "author": "paulpauper",
+        "collected_at": "2026-04-02T21:16:25.715301"
+    },
+    {
+        "post_id": 47555273,
+        "title": "Audio tapes reveal mass rule-breaking in Milgram's obedience experiments",
+        "category": "science",
+        "score": 227,
+        "num_comments": 132,
+        "author": "lentoutcry",
+        "collected_at": "2026-04-02T21:16:26.905463"
+    },
+    {
+        "post_id": 47548164,
+        "title": "Researchers find 3,500-year-old loom that reveals textile revolution",
+        "category": "science",
+        "score": 132,
+        "num_comments": 19,
+        "author": "geox",
+        "collected_at": "2026-04-02T21:16:42.342729"
+    },
+    {
+        "post_id": 47554557,
+        "title": "Playing Wolfenstein 3D with one hand in 2026",
+        "category": "gaming",
+        "score": 30,
+        "num_comments": 12,
+        "author": "Brajeshwar",
+        "collected_at": "2026-04-02T21:17:11.698532"
+    },
+    {
+        "post_id": 47560017,
+        "title": "6o6 v1.1: Faster 6502-on-6502 virtualization for a C64/Apple II Apple-1 emulator",
+        "category": "gaming",
+        "score": 34,
+        "num_comments": 2,
+        "author": "classichasclass",
+        "collected_at": "2026-04-02T21:17:38.941747"
+    },
+    {
+        "post_id": 47585860,
+        "title": "In Expanding de Sitter Space, Quantum Mechanics Gets More Elusive",
+        "category": "science",
+        "score": 32,
+        "num_comments": 2,
+        "author": "pseudolus",
+        "collected_at": "2026-04-02T21:18:33.607164"
+    },
+    {
+        "post_id": 47564579,
+        "title": "The rise and fall of IBM's 4 Pi aerospace computers: an illustrated history",
+        "category": "science",
+        "score": 100,
+        "num_comments": 25,
+        "author": "zdw",
+        "collected_at": "2026-04-02T21:18:47.484149"
+    },
+    {
+        "post_id": 47598415,
+        "title": "A million new SpaceX satellites will destroy the night sky",
+        "category": "science",
+        "score": 48,
+        "num_comments": 39,
+        "author": "01-_-",
+        "collected_at": "2026-04-02T21:19:01.453934"
+    },
+    {
+        "post_id": 47605132,
+        "title": "SpaceX files for IPO, targets $1.75T valuation",
+        "category": "science",
+        "score": 11,
+        "num_comments": 2,
+        "author": "AndrewDucker",
+        "collected_at": "2026-04-02T21:19:48.590445"
+    },
+    {
+        "post_id": 47608182,
+        "title": "Some of the most popular graduate degrees don't pay off financially, study finds",
+        "category": "science",
+        "score": 4,
+        "num_comments": 3,
+        "author": "bookofjoe",
+        "collected_at": "2026-04-02T21:21:16.746190"
+    },
+    {
+        "post_id": 47546911,
+        "title": "Capability-Based Security for Redox: Namespace and CWD as Capabilities",
+        "category": "science",
+        "score": 65,
+        "num_comments": 9,
+        "author": "ejplatzer",
+        "collected_at": "2026-04-02T21:21:49.798872"
+    },
+    {
+        "post_id": 47592280,
+        "title": "Show HN: Multi-agent autoresearch for ANE inference beats Apple's CoreML by 6×",
+        "category": "science",
+        "score": 6,
+        "num_comments": 0,
+        "author": "christinetyip",
+        "collected_at": "2026-04-02T21:22:12.647748"
+    },
+    {
+        "post_id": 47565955,
+        "title": "We Added a Console Notice to Internationalizationext – and Why We Removed It",
+        "category": "gaming",
+        "score": 15,
+        "num_comments": 1,
+        "author": "screeny05",
+        "collected_at": "2026-04-02T21:22:52.256562"
+    }
+]

@@ -1,0 +1,794 @@
+[
+    {
+        "post_id": 47679121,
+        "title": "Project Glasswing: Securing critical software for the AI era",
+        "category": "technology",
+        "score": 382,
+        "num_comments": 142,
+        "author": "Ryan5453",
+        "collected_at": "2026-04-08T01:45:59.148470"
+    },
+    {
+        "post_id": 47679258,
+        "title": "System Card: Claude Mythos Preview [pdf]",
+        "category": "other",
+        "score": 256,
+        "num_comments": 162,
+        "author": "be7a",
+        "collected_at": "2026-04-08T01:46:02.273496"
+    },
+    {
+        "post_id": 47679155,
+        "title": "Assessing Claude Mythos Preview's cybersecurity capabilities",
+        "category": "other",
+        "score": 142,
+        "num_comments": 16,
+        "author": "sweis",
+        "collected_at": "2026-04-08T01:46:05.446393"
+    },
+    {
+        "post_id": 47677853,
+        "title": "GLM-5.1: Towards Long-Horizon Tasks",
+        "category": "other",
+        "score": 278,
+        "num_comments": 87,
+        "author": "zixuanlimit",
+        "collected_at": "2026-04-08T01:46:08.621389"
+    },
+    {
+        "post_id": 47680404,
+        "title": "S3 Files and the changing face of S3",
+        "category": "other",
+        "score": 31,
+        "num_comments": 6,
+        "author": "werner",
+        "collected_at": "2026-04-08T01:46:11.693370"
+    },
+    {
+        "post_id": 47678573,
+        "title": "Cambodia unveils a statue of famous landmine-sniffing rat Magawa",
+        "category": "other",
+        "score": 157,
+        "num_comments": 31,
+        "author": "speckx",
+        "collected_at": "2026-04-08T01:46:14.866302"
+    },
+    {
+        "post_id": 47680309,
+        "title": "Show HN: Gemma 4 Multimodal Fine-Tuner for Apple Silicon",
+        "category": "other",
+        "score": 23,
+        "num_comments": 2,
+        "author": "MediaSquirrel",
+        "collected_at": "2026-04-08T01:46:17.938350"
+    },
+    {
+        "post_id": 47657268,
+        "title": "A truck driver spent 20 years making a scale model of every building in NYC",
+        "category": "other",
+        "score": 100,
+        "num_comments": 14,
+        "author": "1659447091",
+        "collected_at": "2026-04-08T01:46:21.010969"
+    },
+    {
+        "post_id": 47673360,
+        "title": "Show HN: Brutalist Concrete Laptop Stand (2024)",
+        "category": "other",
+        "score": 625,
+        "num_comments": 197,
+        "author": "sam-bee",
+        "collected_at": "2026-04-08T01:46:24.391509"
+    },
+    {
+        "post_id": 47677885,
+        "title": "Rescuing old printers with an in-browser Linux VM bridged to WebUSB over USB/IP",
+        "category": "other",
+        "score": 93,
+        "num_comments": 31,
+        "author": "gmac",
+        "collected_at": "2026-04-08T01:46:27.381178"
+    },
+    {
+        "post_id": 47675625,
+        "title": "Cloudflare targets 2029 for full post-quantum security",
+        "category": "technology",
+        "score": 201,
+        "num_comments": 65,
+        "author": "ilreb",
+        "collected_at": "2026-04-08T01:46:30.432366"
+    },
+    {
+        "post_id": 47677241,
+        "title": "Taste in the age of AI and LLMs",
+        "category": "technology",
+        "score": 166,
+        "num_comments": 150,
+        "author": "speckx",
+        "collected_at": "2026-04-08T01:46:33.502798"
+    },
+    {
+        "post_id": 47664836,
+        "title": "AI helps add 10k more photos to OldNYC",
+        "category": "technology",
+        "score": 72,
+        "num_comments": 20,
+        "author": "evakhoury",
+        "collected_at": "2026-04-08T01:46:36.677229"
+    },
+    {
+        "post_id": 47675213,
+        "title": "Google open-sources experimental agent orchestration testbed Scion",
+        "category": "science",
+        "score": 101,
+        "num_comments": 30,
+        "author": "timbilt",
+        "collected_at": "2026-04-08T01:46:39.852367"
+    },
+    {
+        "post_id": 47680532,
+        "title": "Cells for NetBSD: kernel-enforced, jail-like isolation",
+        "category": "technology",
+        "score": 5,
+        "num_comments": 1,
+        "author": "akagusu",
+        "collected_at": "2026-04-08T01:46:43.027243"
+    },
+    {
+        "post_id": 47658104,
+        "title": "The Image Boards of Hayao Miyazaki",
+        "category": "other",
+        "score": 20,
+        "num_comments": 4,
+        "author": "vinhnx",
+        "collected_at": "2026-04-08T01:46:46.406653"
+    },
+    {
+        "post_id": 47673005,
+        "title": "We found an undocumented bug in the Apollo 11 guidance computer code",
+        "category": "other",
+        "score": 344,
+        "num_comments": 174,
+        "author": "henrygarner",
+        "collected_at": "2026-04-08T01:46:49.580475"
+    },
+    {
+        "post_id": 47631515,
+        "title": "A new Postcrossing stamp from the USA",
+        "category": "other",
+        "score": 57,
+        "num_comments": 17,
+        "author": "Tomte",
+        "collected_at": "2026-04-08T01:46:52.754845"
+    },
+    {
+        "post_id": 47675302,
+        "title": "9 Mothers (YC P26) Is Hiring – Lead Robotics and More",
+        "category": "other",
+        "score": 1,
+        "num_comments": 0,
+        "author": "ukd1",
+        "collected_at": "2026-04-08T01:46:55.826805"
+    },
+    {
+        "post_id": 47671219,
+        "title": "John Coltrane Illustrates the Mathematics of Jazz",
+        "category": "other",
+        "score": 62,
+        "num_comments": 4,
+        "author": "luu",
+        "collected_at": "2026-04-08T01:46:58.898892"
+    },
+    {
+        "post_id": 47676557,
+        "title": "Moving fast in hardware: lessons from lab to $100M ARR",
+        "category": "other",
+        "score": 82,
+        "num_comments": 22,
+        "author": "rryan",
+        "collected_at": "2026-04-08T01:47:02.072223"
+    },
+    {
+        "post_id": 47628163,
+        "title": "Boneyard: Generate pixel-perfect skeleton screens from your real DOM",
+        "category": "other",
+        "score": 8,
+        "num_comments": 3,
+        "author": "steveharing1",
+        "collected_at": "2026-04-08T01:47:05.055435"
+    },
+    {
+        "post_id": 47637580,
+        "title": "Emotion Concepts and Their Function in a Large Language Model",
+        "category": "other",
+        "score": 41,
+        "num_comments": 4,
+        "author": "Anon84",
+        "collected_at": "2026-04-08T01:47:08.216273"
+    },
+    {
+        "post_id": 47677142,
+        "title": "12k Tons of Dumped Orange Peel Grew into a Landscape Nobody Expected (2017)",
+        "category": "other",
+        "score": 212,
+        "num_comments": 76,
+        "author": "pulisse",
+        "collected_at": "2026-04-08T01:47:11.390430"
+    },
+    {
+        "post_id": 47675893,
+        "title": "How a blind man made it possible for others with low vision to build Lego sets",
+        "category": "other",
+        "score": 7,
+        "num_comments": 2,
+        "author": "speckx",
+        "collected_at": "2026-04-08T01:47:14.463329"
+    },
+    {
+        "post_id": 47675013,
+        "title": "Dropping Cloudflare for Bunny.net",
+        "category": "technology",
+        "score": 335,
+        "num_comments": 179,
+        "author": "shintoist",
+        "collected_at": "2026-04-08T01:47:17.740316"
+    },
+    {
+        "post_id": 47672295,
+        "title": "Every GPU That Mattered",
+        "category": "other",
+        "score": 286,
+        "num_comments": 164,
+        "author": "jonbaer",
+        "collected_at": "2026-04-08T01:47:20.811313"
+    },
+    {
+        "post_id": 47679979,
+        "title": "US labor force participation continues to slide",
+        "category": "other",
+        "score": 41,
+        "num_comments": 11,
+        "author": "toomuchtodo",
+        "collected_at": "2026-04-08T01:47:23.986336"
+    },
+    {
+        "post_id": 47674027,
+        "title": "Show HN: A cartographer's attempt to realistically map Tolkien's world",
+        "category": "other",
+        "score": 137,
+        "num_comments": 25,
+        "author": "intofarlands",
+        "collected_at": "2026-04-08T01:47:27.057224"
+    },
+    {
+        "post_id": 47614528,
+        "title": "My Experience as a Rice Farmer",
+        "category": "other",
+        "score": 338,
+        "num_comments": 169,
+        "author": "surprisetalk",
+        "collected_at": "2026-04-08T01:47:30.334995"
+    },
+    {
+        "post_id": 47637353,
+        "title": "SQLite in Production: Lessons from Running a Store on a Single File",
+        "category": "other",
+        "score": 156,
+        "num_comments": 100,
+        "author": "thunderbong",
+        "collected_at": "2026-04-08T01:47:33.611667"
+    },
+    {
+        "post_id": 47616475,
+        "title": "Haunting Photos Show the Aftermath of the Kursk Submarine Disaster in 2000",
+        "category": "other",
+        "score": 155,
+        "num_comments": 48,
+        "author": "mooreds",
+        "collected_at": "2026-04-08T01:47:36.991498"
+    },
+    {
+        "post_id": 47680023,
+        "title": "Tailslayer: Library for reducing tail latency in RAM reads",
+        "category": "technology",
+        "score": 3,
+        "num_comments": 1,
+        "author": "hasheddan",
+        "collected_at": "2026-04-08T01:47:40.267313"
+    },
+    {
+        "post_id": 47672884,
+        "title": "Identify a London Underground Line just by listening to it",
+        "category": "other",
+        "score": 161,
+        "num_comments": 51,
+        "author": "nelson687",
+        "collected_at": "2026-04-08T01:47:43.646780"
+    },
+    {
+        "post_id": 47617103,
+        "title": "Wi-Fi That Can Withstand a Nuclear Reactor: This receiver chip can take it",
+        "category": "other",
+        "score": 81,
+        "num_comments": 7,
+        "author": "voxadam",
+        "collected_at": "2026-04-08T01:47:46.924255"
+    },
+    {
+        "post_id": 47678888,
+        "title": "LED bulbs can damage paintings",
+        "category": "technology",
+        "score": 8,
+        "num_comments": 2,
+        "author": "CGMthrowaway",
+        "collected_at": "2026-04-08T01:47:50.124086"
+    },
+    {
+        "post_id": 47659135,
+        "title": "Sam Altman may control our future – can he be trusted?",
+        "category": "other",
+        "score": 1922,
+        "num_comments": 786,
+        "author": "adrianhon",
+        "collected_at": "2026-04-08T01:47:53.273134"
+    },
+    {
+        "post_id": 47672318,
+        "title": "Blackholing My Email",
+        "category": "technology",
+        "score": 157,
+        "num_comments": 26,
+        "author": "semyonsh",
+        "collected_at": "2026-04-08T01:47:56.344964"
+    },
+    {
+        "post_id": 47676044,
+        "title": "Show HN: Finalrun – Spec-driven testing using English and vision for mobile apps",
+        "category": "gaming",
+        "score": 21,
+        "num_comments": 7,
+        "author": "ashish004",
+        "collected_at": "2026-04-08T01:47:59.312942"
+    },
+    {
+        "post_id": 47629021,
+        "title": "Global Physics Photowalk: 2025 winners revealed",
+        "category": "science",
+        "score": 24,
+        "num_comments": 1,
+        "author": "ibobev",
+        "collected_at": "2026-04-08T01:48:02.591432"
+    },
+    {
+        "post_id": 47673379,
+        "title": "DeiMOS – A Superoptimizer for the MOS 6502",
+        "category": "other",
+        "score": 72,
+        "num_comments": 17,
+        "author": "Aransentin",
+        "collected_at": "2026-04-08T01:48:05.867589"
+    },
+    {
+        "post_id": 47672778,
+        "title": "Breaking the console: a brief history of video game security",
+        "category": "gaming",
+        "score": 83,
+        "num_comments": 25,
+        "author": "sprado",
+        "collected_at": "2026-04-08T01:48:09.145121"
+    },
+    {
+        "post_id": 47673880,
+        "title": "Show HN: Pion/handoff – Move WebRTC out of browser and into Go",
+        "category": "other",
+        "score": 87,
+        "num_comments": 13,
+        "author": "Sean-Der",
+        "collected_at": "2026-04-08T01:48:12.421017"
+    },
+    {
+        "post_id": 47673541,
+        "title": "AI may be making us think and write more alike",
+        "category": "technology",
+        "score": 203,
+        "num_comments": 212,
+        "author": "giuliomagnifico",
+        "collected_at": "2026-04-08T01:48:28.496754"
+    },
+    {
+        "post_id": 47674950,
+        "title": "An AI robot in my home",
+        "category": "technology",
+        "score": 12,
+        "num_comments": 4,
+        "author": "kukanani",
+        "collected_at": "2026-04-08T01:48:50.105746"
+    },
+    {
+        "post_id": 47679873,
+        "title": "College instructor turns to typewriters to curb AI-written work",
+        "category": "technology",
+        "score": 6,
+        "num_comments": 0,
+        "author": "ohjeez",
+        "collected_at": "2026-04-08T01:49:11.914210"
+    },
+    {
+        "post_id": 47627217,
+        "title": "Running Out of Disk Space in Production",
+        "category": "science",
+        "score": 124,
+        "num_comments": 68,
+        "author": "romes",
+        "collected_at": "2026-04-08T01:49:21.334767"
+    },
+    {
+        "post_id": 47679503,
+        "title": "Linux kernel maintainers are following through on removing Intel 486 support",
+        "category": "technology",
+        "score": 4,
+        "num_comments": 0,
+        "author": "cpeterso",
+        "collected_at": "2026-04-08T01:49:33.725338"
+    },
+    {
+        "post_id": 47661065,
+        "title": "The team behind a pro-Iran, Lego-themed viral-video campaign",
+        "category": "technology",
+        "score": 156,
+        "num_comments": 251,
+        "author": "tantalor",
+        "collected_at": "2026-04-08T01:49:55.433527"
+    },
+    {
+        "post_id": 47667672,
+        "title": "Show HN: Hippo, biologically inspired memory for AI agents",
+        "category": "technology",
+        "score": 116,
+        "num_comments": 23,
+        "author": "kitfunso",
+        "collected_at": "2026-04-08T01:50:01.474749"
+    },
+    {
+        "post_id": 47678393,
+        "title": "Testing suggests Google's AI Overviews tell millions lies per hour",
+        "category": "technology",
+        "score": 7,
+        "num_comments": 1,
+        "author": "SockThief",
+        "collected_at": "2026-04-08T01:50:26.766732"
+    },
+    {
+        "post_id": 47678747,
+        "title": "This Spillway Failed on Purpose [video]",
+        "category": "technology",
+        "score": 7,
+        "num_comments": 0,
+        "author": "Wilsoniumite",
+        "collected_at": "2026-04-08T01:50:36.085628"
+    },
+    {
+        "post_id": 47665902,
+        "title": "Wikipedia's AI agent row likely just the beginning of the bot-ocalypse",
+        "category": "technology",
+        "score": 64,
+        "num_comments": 86,
+        "author": "hackernj",
+        "collected_at": "2026-04-08T01:50:49.090420"
+    },
+    {
+        "post_id": 47662596,
+        "title": "AI singer now occupies eleven spots on iTunes singles chart",
+        "category": "technology",
+        "score": 234,
+        "num_comments": 366,
+        "author": "flinner",
+        "collected_at": "2026-04-08T01:51:02.298638"
+    },
+    {
+        "post_id": 47665207,
+        "title": "SOM: A minimal Smalltalk for teaching of and research on Virtual Machines",
+        "category": "science",
+        "score": 54,
+        "num_comments": 0,
+        "author": "tosh",
+        "collected_at": "2026-04-08T01:51:28.615627"
+    },
+    {
+        "post_id": 47652007,
+        "title": "Show HN: Real-time AI (audio/video in, voice out) on an M3 Pro with Gemma E2B",
+        "category": "technology",
+        "score": 283,
+        "num_comments": 35,
+        "author": "karimf",
+        "collected_at": "2026-04-08T01:51:53.806097"
+    },
+    {
+        "post_id": 47664205,
+        "title": "Adobe modifies hosts file to detect whether Creative Cloud is installed",
+        "category": "technology",
+        "score": 327,
+        "num_comments": 161,
+        "author": "rglullis",
+        "collected_at": "2026-04-08T01:52:06.399944"
+    },
+    {
+        "post_id": 47656981,
+        "title": "Drop, formerly Massdrop, ends most collaborations and rebrands under Corsair",
+        "category": "technology",
+        "score": 132,
+        "num_comments": 71,
+        "author": "stevebmark",
+        "collected_at": "2026-04-08T01:52:12.544149"
+    },
+    {
+        "post_id": 47655367,
+        "title": "Show HN: Gemma Gem – AI model embedded in a browser – no API keys, no cloud",
+        "category": "technology",
+        "score": 153,
+        "num_comments": 21,
+        "author": "ikessler",
+        "collected_at": "2026-04-08T01:52:19.200974"
+    },
+    {
+        "post_id": 47648828,
+        "title": "Eight years of wanting, three months of building with AI",
+        "category": "technology",
+        "score": 942,
+        "num_comments": 299,
+        "author": "brilee",
+        "collected_at": "2026-04-08T01:52:38.245349"
+    },
+    {
+        "post_id": 47667504,
+        "title": "Ask HN: How do you handle marketing as a solo technical founder?",
+        "category": "technology",
+        "score": 111,
+        "num_comments": 82,
+        "author": "lazarkap",
+        "collected_at": "2026-04-08T01:52:41.421707"
+    },
+    {
+        "post_id": 47680076,
+        "title": "China is winning one AI race, the US another – but either might pull ahead",
+        "category": "technology",
+        "score": 7,
+        "num_comments": 0,
+        "author": "devonnull",
+        "collected_at": "2026-04-08T01:52:51.169929"
+    },
+    {
+        "post_id": 47678204,
+        "title": "Wait Out AI's Super-Spending False Start",
+        "category": "technology",
+        "score": 3,
+        "num_comments": 1,
+        "author": "strict9",
+        "collected_at": "2026-04-08T01:53:00.466023"
+    },
+    {
+        "post_id": 47676363,
+        "title": "Claude is having another moment, again",
+        "category": "technology",
+        "score": 21,
+        "num_comments": 2,
+        "author": "ksajadi",
+        "collected_at": "2026-04-08T01:53:06.611006"
+    },
+    {
+        "post_id": 47650502,
+        "title": "Computational Physics (2nd Edition) (2025)",
+        "category": "science",
+        "score": 183,
+        "num_comments": 22,
+        "author": "teleforce",
+        "collected_at": "2026-04-08T01:53:23.199290"
+    },
+    {
+        "post_id": 47672792,
+        "title": "MemPalace, the highest-scoring AI memory system ever benchmarked",
+        "category": "technology",
+        "score": 34,
+        "num_comments": 5,
+        "author": "rochoa",
+        "collected_at": "2026-04-08T01:53:26.477084"
+    },
+    {
+        "post_id": 47656303,
+        "title": "Case study: recovery of a corrupted 12 TB multi-device pool",
+        "category": "science",
+        "score": 116,
+        "num_comments": 65,
+        "author": "salt4034",
+        "collected_at": "2026-04-08T01:54:08.460611"
+    },
+    {
+        "post_id": 47673444,
+        "title": "No \"New Deal\" for OpenAI",
+        "category": "technology",
+        "score": 17,
+        "num_comments": 1,
+        "author": "jger15",
+        "collected_at": "2026-04-08T01:54:21.362750"
+    },
+    {
+        "post_id": 47648404,
+        "title": "My Google Workspace account suspension",
+        "category": "science",
+        "score": 369,
+        "num_comments": 218,
+        "author": "zenincognito",
+        "collected_at": "2026-04-08T01:57:58.958307"
+    },
+    {
+        "post_id": 47667008,
+        "title": "Show HN: I built a site that turns your Steam gaming hours into a RL skill tree",
+        "category": "gaming",
+        "score": 6,
+        "num_comments": 3,
+        "author": "naorz",
+        "collected_at": "2026-04-08T01:58:45.550711"
+    },
+    {
+        "post_id": 47641141,
+        "title": "IBM 3270 Information Display System: Color and Programmed Symbols (1979) [pdf]",
+        "category": "gaming",
+        "score": 56,
+        "num_comments": 13,
+        "author": "hggh",
+        "collected_at": "2026-04-08T01:58:59.476435"
+    },
+    {
+        "post_id": 47629485,
+        "title": "A case study in testing with 100+ Claude agents in parallel",
+        "category": "science",
+        "score": 66,
+        "num_comments": 54,
+        "author": "thejash",
+        "collected_at": "2026-04-08T01:59:49.856149"
+    },
+    {
+        "post_id": 47639303,
+        "title": "Show HN: I made open source, zero power PCB hackathon badges",
+        "category": "gaming",
+        "score": 158,
+        "num_comments": 18,
+        "author": "kaipereira",
+        "collected_at": "2026-04-08T02:00:49.248566"
+    },
+    {
+        "post_id": 47639727,
+        "title": "When legal sports betting surges, so do Americans' financial problems",
+        "category": "finance",
+        "score": 221,
+        "num_comments": 146,
+        "author": "pseudolus",
+        "collected_at": "2026-04-08T02:01:02.975474"
+    },
+    {
+        "post_id": 47644726,
+        "title": "Power-washing, pool-cleaning and mowing – playing games about mundane jobs",
+        "category": "gaming",
+        "score": 24,
+        "num_comments": 4,
+        "author": "andsoitis",
+        "collected_at": "2026-04-08T02:03:10.661264"
+    },
+    {
+        "post_id": 47611993,
+        "title": "VR Realizes the Cyberspace Metaphor",
+        "category": "science",
+        "score": 17,
+        "num_comments": 17,
+        "author": "dryadin",
+        "collected_at": "2026-04-08T02:04:55.926109"
+    },
+    {
+        "post_id": 47615449,
+        "title": "Artemis II will use laser beams to live-stream 4K moon footage at 260 Mbps",
+        "category": "gaming",
+        "score": 374,
+        "num_comments": 151,
+        "author": "speckx",
+        "collected_at": "2026-04-08T02:05:08.316742"
+    },
+    {
+        "post_id": 47630109,
+        "title": "Firm boosts H.264 streaming license fees from $100k up to staggering $4.5M",
+        "category": "gaming",
+        "score": 193,
+        "num_comments": 75,
+        "author": "MaximilianEmel",
+        "collected_at": "2026-04-08T02:05:52.757167"
+    },
+    {
+        "post_id": 47606840,
+        "title": "DRAM pricing is killing the hobbyist SBC market",
+        "category": "finance",
+        "score": 631,
+        "num_comments": 548,
+        "author": "ingve",
+        "collected_at": "2026-04-08T02:08:05.466322"
+    },
+    {
+        "post_id": 47669575,
+        "title": "New Jersey cannot regulate Kalshi's prediction market, US appeals court rules",
+        "category": "finance",
+        "score": 7,
+        "num_comments": 0,
+        "author": "pseudolus",
+        "collected_at": "2026-04-08T02:08:29.941131"
+    },
+    {
+        "post_id": 47650383,
+        "title": "Program analysis using random interpretation (2005) [pdf]",
+        "category": "finance",
+        "score": 6,
+        "num_comments": 0,
+        "author": "azhenley",
+        "collected_at": "2026-04-08T02:08:36.390925"
+    },
+    {
+        "post_id": 47658204,
+        "title": "PlayStation 3 emulator makes Cell CPU 'breakthrough' that improves performance",
+        "category": "gaming",
+        "score": 13,
+        "num_comments": 0,
+        "author": "adunk",
+        "collected_at": "2026-04-08T02:09:08.750691"
+    },
+    {
+        "post_id": 47649917,
+        "title": "SPF/PC v4 for MS-DOS, FreeDOS, x86",
+        "category": "gaming",
+        "score": 22,
+        "num_comments": 4,
+        "author": "hggh",
+        "collected_at": "2026-04-08T02:09:18.479197"
+    },
+    {
+        "post_id": 47653642,
+        "title": "Binary obfuscation used in AAA Games",
+        "category": "gaming",
+        "score": 3,
+        "num_comments": 0,
+        "author": "noztol",
+        "collected_at": "2026-04-08T02:10:17.152432"
+    },
+    {
+        "post_id": 47651764,
+        "title": "How Close Is Too Close? Applying Fluid Dynamics Research Methods to PC Cooling",
+        "category": "science",
+        "score": 3,
+        "num_comments": 1,
+        "author": "LabsLucas",
+        "collected_at": "2026-04-08T02:11:07.634747"
+    },
+    {
+        "post_id": 47607394,
+        "title": "SolveSpace (open source 2D/3D CAD) working on Windows 2000 (2025)",
+        "category": "science",
+        "score": 40,
+        "num_comments": 6,
+        "author": "ruevs",
+        "collected_at": "2026-04-08T02:11:50.133360"
+    },
+    {
+        "post_id": 47644790,
+        "title": "Playing Card Deck Design Tips",
+        "category": "gaming",
+        "score": 4,
+        "num_comments": 2,
+        "author": "Timothee",
+        "collected_at": "2026-04-08T02:13:24.543522"
+    },
+    {
+        "post_id": 47648307,
+        "title": "Virtual Mars Traverse: Every inch of Curiosity rover's path since 2012 landing",
+        "category": "gaming",
+        "score": 4,
+        "num_comments": 0,
+        "author": "bookofjoe",
+        "collected_at": "2026-04-08T02:13:27.732336"
+    }
+]
